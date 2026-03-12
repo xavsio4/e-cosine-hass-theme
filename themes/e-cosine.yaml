@@ -1,0 +1,178 @@
+e-cosine:
+  # ─────────────────────────────────────────
+  # e-cosine hass theme
+  # shadcn/ui inspired Home Assistant theme
+  # https://github.com/your-org/e-cosine-hass-theme
+  # ─────────────────────────────────────────
+
+  # --- Background ---
+  lovelace-background: "var(--background)"
+  background-color: "#09090b"
+  primary-background-color: "#09090b"
+  secondary-background-color: "#18181b"
+  card-background-color: "#18181b"
+  primary-color: "#a1a1aa"
+
+  # --- Typography ---
+  primary-text-color: "#fafafa"
+  secondary-text-color: "#a1a1aa"
+  text-primary-color: "#fafafa"
+  disabled-text-color: "#52525b"
+  label-badge-background-color: "#18181b"
+  label-badge-text-color: "#fafafa"
+
+  # --- Borders ---
+  divider-color: "#27272a"
+  ha-card-border-color: "#27272a"
+  ha-card-border-width: "1px"
+  ha-card-border-radius: "12px"
+  ha-card-box-shadow: "0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4)"
+
+  # --- Accent / Primary ---
+  accent-color: "#6366f1"           # indigo-500
+  state-icon-color: "#71717a"
+  state-icon-active-color: "#6366f1"
+
+  # --- Status colors ---
+  success-color: "#22c55e"
+  warning-color: "#f59e0b"
+  error-color: "#ef4444"
+  info-color: "#3b82f6"
+
+  # --- Sidebar ---
+  sidebar-background-color: "#09090b"
+  sidebar-text-color: "#a1a1aa"
+  sidebar-icon-color: "#71717a"
+  sidebar-selected-text-color: "#fafafa"
+  sidebar-selected-icon-color: "#6366f1"
+  sidebar-border-color: "#27272a"
+
+  # --- Header ---
+  app-header-background-color: "#09090b"
+  app-header-text-color: "#fafafa"
+  app-header-selection-bar-color: "#6366f1"
+  app-header-edit-background-color: "#18181b"
+
+  # --- Inputs ---
+  input-fill-color: "#27272a"
+  input-idle-line-color: "#3f3f46"
+  input-hover-line-color: "#6366f1"
+  input-label-ink-color: "#a1a1aa"
+  input-ink-color: "#fafafa"
+  input-dropdown-icon-color: "#71717a"
+  input-outlined-idle-border-color: "#3f3f46"
+  input-outlined-hover-border-color: "#6366f1"
+  input-outlined-label-color: "#a1a1aa"
+
+  # --- Buttons ---
+  mdc-button-outline-color: "#3f3f46"
+
+  # --- Sliders ---
+  paper-slider-active-color: "#6366f1"
+  paper-slider-knob-color: "#fafafa"
+  paper-slider-knob-start-color: "#71717a"
+  paper-slider-pin-color: "#6366f1"
+  paper-slider-container-color: "#27272a"
+
+  # --- Toggles ---
+  paper-toggle-button-checked-button-color: "#fafafa"
+  paper-toggle-button-checked-bar-color: "#6366f1"
+  paper-toggle-button-unchecked-button-color: "#71717a"
+  paper-toggle-button-unchecked-bar-color: "#3f3f46"
+
+  # --- Chips ---
+  ha-chip-background-color: "#27272a"
+  ha-chip-text-color: "#a1a1aa"
+  ha-chip-icon-color: "#71717a"
+
+  # --- Entity state colors ---
+  entity-picture-size: "40px"
+  state-active-color: "#6366f1"
+  state-inactive-color: "#3f3f46"
+  state-on-color: "#6366f1"
+  state-off-color: "#3f3f46"
+  state-home-color: "#22c55e"
+  state-not-home-color: "#71717a"
+  state-alert-color: "#ef4444"
+  state-media-playing-color: "#6366f1"
+
+  # --- Mushroom card tokens ---
+  mush-rgb-card-background-color: "24, 24, 27"
+  mush-card-primary-color: "250, 250, 250"
+  mush-card-secondary-color: "161, 161, 170"
+  mush-spacing: "12px"
+  mush-icon-border-radius: "50%"
+  mush-chip-border-radius: "99px"
+  mush-control-border-radius: "12px"
+
+  # --- Font ---
+  paper-font-body1_-_font-family: "'Inter', 'Helvetica Neue', sans-serif"
+  paper-font-common-base_-_font-family: "'Inter', 'Helvetica Neue', sans-serif"
+  paper-font-headline_-_font-family: "'Inter', 'Helvetica Neue', sans-serif"
+  mdc-typography-font-family: "'Inter', 'Helvetica Neue', sans-serif"
+
+e-cosine-light:
+  # ─────────────────────────────────────────
+  # e-cosine hass theme — Light mode
+  # ─────────────────────────────────────────
+
+  lovelace-background: "var(--background)"
+  background-color: "#fafafa"
+  primary-background-color: "#fafafa"
+  secondary-background-color: "#f4f4f5"
+  card-background-color: "#ffffff"
+  primary-color: "#71717a"
+
+  primary-text-color: "#09090b"
+  secondary-text-color: "#71717a"
+  text-primary-color: "#09090b"
+  disabled-text-color: "#a1a1aa"
+
+  divider-color: "#e4e4e7"
+  ha-card-border-color: "#e4e4e7"
+  ha-card-border-width: "1px"
+  ha-card-border-radius: "12px"
+  ha-card-box-shadow: "0 1px 3px 0 rgb(0 0 0 / 0.07), 0 1px 2px -1px rgb(0 0 0 / 0.07)"
+
+  accent-color: "#6366f1"
+  state-icon-color: "#71717a"
+  state-icon-active-color: "#6366f1"
+
+  success-color: "#16a34a"
+  warning-color: "#d97706"
+  error-color: "#dc2626"
+  info-color: "#2563eb"
+
+  sidebar-background-color: "#ffffff"
+  sidebar-text-color: "#71717a"
+  sidebar-icon-color: "#a1a1aa"
+  sidebar-selected-text-color: "#09090b"
+  sidebar-selected-icon-color: "#6366f1"
+  sidebar-border-color: "#e4e4e7"
+
+  app-header-background-color: "#ffffff"
+  app-header-text-color: "#09090b"
+  app-header-selection-bar-color: "#6366f1"
+
+  input-fill-color: "#f4f4f5"
+  input-idle-line-color: "#d4d4d8"
+  input-hover-line-color: "#6366f1"
+  input-label-ink-color: "#71717a"
+  input-ink-color: "#09090b"
+
+  paper-slider-active-color: "#6366f1"
+  paper-slider-knob-color: "#ffffff"
+  paper-slider-container-color: "#e4e4e7"
+
+  paper-toggle-button-checked-button-color: "#ffffff"
+  paper-toggle-button-checked-bar-color: "#6366f1"
+  paper-toggle-button-unchecked-button-color: "#a1a1aa"
+  paper-toggle-button-unchecked-bar-color: "#d4d4d8"
+
+  mush-rgb-card-background-color: "255, 255, 255"
+  mush-card-primary-color: "9, 9, 11"
+  mush-card-secondary-color: "113, 113, 122"
+
+  paper-font-body1_-_font-family: "'Inter', 'Helvetica Neue', sans-serif"
+  paper-font-common-base_-_font-family: "'Inter', 'Helvetica Neue', sans-serif"
+  mdc-typography-font-family: "'Inter', 'Helvetica Neue', sans-serif"
